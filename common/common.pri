@@ -30,7 +30,7 @@ DESTDIR = $$PWD/../../lib/$$COMPILENAME/$$platform/$$TARGET
 
 LIBDIR = $$PWD/../../lib/$$COMPILENAME/$$platform
 
-# INCLUDEDIR=$$PWD/include
+
 
 equals(TEMPLATE, app){
 DESTDIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET
