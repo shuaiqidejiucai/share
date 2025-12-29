@@ -22,17 +22,17 @@ win32:msvc* {
     COMPILENAME=mscv
 }
 #release:DEFINES+=QT_NO_DEBUG_OUTPUT
-OBJECTS_DIR = $$PWD/build/$$COMPILENAME/$$platform/$$TARGET/obj
-MOC_DIR = $$PWD/build/$$COMPILENAME/$$platform/$$TARGET/moc
-UI_DIR = $$PWD/build/$$COMPILENAME/$$platform/$$TARGET/ui
-RCC_DIR = $$PWD/build/$$COMPILENAME/$$platform/$$TARGET/rcc
-DESTDIR = $$PWD/lib/$$COMPILENAME/$$platform/$$TARGET
+OBJECTS_DIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET/obj
+MOC_DIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET/moc
+UI_DIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET/ui
+RCC_DIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET/rcc
+DESTDIR = $$PWD/../../lib/$$COMPILENAME/$$platform/$$TARGET
 
-LIBDIR = $$PWD/lib/$$COMPILENAME/$$platform
+LIBDIR = $$PWD/../../lib/$$COMPILENAME/$$platform
 
-INCLUDEDIR=$$PWD/include
+# INCLUDEDIR=$$PWD/include
 
 equals(TEMPLATE, app){
-DESTDIR = $$PWD/build/$$COMPILENAME/$$platform/$$TARGET
+DESTDIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET
 
 }
