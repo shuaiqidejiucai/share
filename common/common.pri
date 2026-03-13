@@ -36,3 +36,6 @@ equals(TEMPLATE, app){
 DESTDIR = $$PWD/../../build/$$COMPILENAME/$$platform/$$TARGET
 
 }
+HEADERS += \
+    $$shareRoot/header/enumtype.h \
+    $$shareRoot/header/structdefine.h
